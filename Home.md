@@ -1,3 +1,5 @@
+https://sklnhunt.github.io/posts/dependencyconfusion/
+
 Exploitation
 Create a package using npm init command. Make sure to provide higher version number during creation process of the package.
 In the package.json file, add the command "preinstall" : "node index.js" under "scripts" parameter as shown in below snippet.
